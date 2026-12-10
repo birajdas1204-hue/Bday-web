@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9e8ec">
+  <title>For My Mayaluuu ♡</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
+    :root{--ink:#553d43;--muted:#92777d;--pink:#e9aab9;--rose:#c86f86;--paper:#fffaf7;--line:#ead8d8;--shadow:0 18px 55px #8953651a}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;color:var(--ink);font-family:'DM Sans',sans-serif;background:#f8e9eb;background-image:radial-gradient(#fff9 1px,transparent 1px);background-size:18px 18px}
+    button{font:inherit;cursor:pointer}
+    .wrap{width:min(920px,92%);margin:auto}
+    .topnote{text-align:center;padding:18px 12px 8px;color:#9d6f7d;font-size:12px;letter-spacing:.15em;text-transform:uppercase}
+    .hero{min-height:92vh;display:grid;place-items:center;padding:34px 0 60px;position:relative;overflow:hidden}
+    .hero:before,.hero:after{content:"";position:absolute;border:1px solid #e5b9c5;border-radius:50%;width:340px;height:340px;opacity:.45}
+    .hero:before{left:-230px;top:10%}.hero:after{right:-240px;bottom:2%;width:420px;height:420px}
+    .hero-card{position:relative;z-index:1;width:min(650px,100%);padding:clamp(28px,7vw,64px);text-align:center;background:#fffaf0e8;border:1px solid #fff;border-radius:5px 5px 18px 5px;box-shadow:var(--shadow);transform:rotate(-.4deg)}
+    .eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#b37d89}
+    h1,h2,h3{font-family:'Playfair Display',serif;font-weight:500}
+    h1{font-size:clamp(46px,9vw,82px);line-height:1.02;margin:18px 0 12px;color:#9f5369}
+    .scribble{font-family:'Caveat',cursive;color:#c8758b;font-size:clamp(27px,5vw,38px);margin:0}
+    .intro{max-width:430px;margin:22px auto 0;color:#826a70;line-height:1.8;font-size:15px}
+    .heartline{color:#d58b9d;font-size:22px;margin:22px 0}
+    .primary{border:0;background:#b96880;color:white;border-radius:999px;padding:14px 25px;box-shadow:0 8px 18px #b9688033;transition:.2s}
+    .primary:hover{transform:translateY(-2px);background:#a95570}
+    .countdown{margin:26px auto 0;display:flex;justify-content:center;gap:10px}
+    .timebox{background:#fff;border:1px solid #f0dce1;border-radius:12px;padding:12px 10px;min-width:68px}
+    .timebox strong{display:block;font-size:25px;font-weight:600;color:#a85d73;font-variant-numeric:tabular-nums}
+    .timebox span{font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:#a78a91}
+    .tiny{font-size:11px;color:#ad9298;margin-top:13px}
+    .hidden{display:none!important}
+    #birthday{padding:15px 0 80px}
+    .section{margin:26px auto 0;padding:clamp(24px,5vw,48px);background:#fffaf5;border:1px solid #fff;border-radius:7px 7px 22px 7px;box-shadow:var(--shadow);position:relative}
+    .section:after{content:"";position:absolute;top:12px;right:14px;width:34px;height:34px;border-top:1px solid #e6c6cd;border-right:1px solid #e6c6cd;opacity:.8}
+    .center{text-align:center}
+    h2{font-size:clamp(30px,6vw,46px);color:#a65b71;margin:8px 0 16px}
+    .lead{line-height:1.85;color:#806a70;max-width:650px;margin:0 auto}
+    .cake{font-size:76px;margin:12px 0 4px;filter:drop-shadow(0 8px 9px #b9688020)}
+    .wish{font-family:'Caveat',cursive;font-size:30px;color:#b96880;margin:12px 0}
+    .memory-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:25px}
+    .polaroid{background:white;padding:10px 10px 18px;box-shadow:0 8px 22px #75505b18;transform:rotate(-2deg);transition:.2s}
+    .polaroid:nth-child(2){transform:rotate(2deg);margin-top:15px}.polaroid:nth-child(3){transform:rotate(-1deg)}
+    .polaroid:hover{transform:rotate(0) translateY(-4px)}
+    .photo{aspect-ratio:4/5;background:linear-gradient(145deg,#f7d9df,#f9eee6 55%,#eac2ce);display:grid;place-items:center;overflow:hidden;color:#a36b7b;text-align:center;padding:12px}
+    .photo img{width:100%;height:100%;object-fit:cover;display:block}
+    .photo .placeholder{font-family:'Caveat',cursive;font-size:24px;line-height:1.2}
+    .caption{font-family:'Caveat',cursive;text-align:center;font-size:23px;color:#8d6570;margin-top:8px}
+    .letter{background:#fffdf7;border:1px solid #eadfd2;padding:clamp(22px,5vw,42px);max-width:680px;margin:22px auto 0;box-shadow:inset 0 0 35px #e7d9c51c}
+    .letter p{font-size:15px;line-height:2;color:#705b5e;margin:0 0 14px}
+    .letter .sign{font-family:'Caveat',cursive;font-size:30px;color:#a85d73;text-align:right;margin-top:22px}
+    .note{font-size:12px;color:#a38a8e;line-height:1.7}
+    .footer{text-align:center;padding:38px 12px 55px;color:#a17d86;font-family:'Caveat',cursive;font-size:25px}
+    .musicrow{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap;margin-top:18px}
+    .secondary{border:1px solid #d9aab6;color:#a65b71;background:transparent;border-radius:999px;padding:11px 18px}
+    .floating{position:fixed;bottom:-30px;z-index:5;pointer-events:none;animation:floatUp 7s linear forwards;color:#d27d95;opacity:.75}
+    @keyframes floatUp{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+    .confetti{position:fixed;top:-12px;width:8px;height:13px;z-index:20;animation:fall 3.4s linear forwards;pointer-events:none}
+    @keyframes fall{to{transform:translateY(110vh) rotate(700deg);opacity:.2}}
+    @media(max-width:620px){.hero{min-height:90svh}.memory-grid{grid-template-columns:1fr 1fr}.polaroid:last-child{grid-column:1/-1;width:65%;justify-self:center}.timebox{min-width:58px;padding:10px 6px}.timebox strong{font-size:22px}.section{padding:25px 19px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+  <div class="topnote" id="topnote">a little something made just for you ♡</div>
+  <main>
+    <section class="hero" id="gate">
+      <div class="hero-card">
+        <div class="eyebrow">A small surprise from your Babu</div>
+        <h1>For Sanskriti</h1>
+        <p class="scribble">my Mayaluuu ♡</p>
+        <p class="intro">I made a little corner of the internet just for you. No rush, sanuuu. Your surprise is waiting right here.</p>
+        <div class="heartline">♡ &nbsp; ♡ &nbsp; ♡</div>
+        <div id="locked">
+          <div class="eyebrow">Your birthday begins in</div>
+          <div class="countdown" aria-live="polite">
+            <div class="timebox"><strong id="days">00</strong><span>days</span></div>
+            <div class="timebox"><strong id="hours">00</strong><span>hours</span></div>
+            <div class="timebox"><strong id="minutes">00</strong><span>minutes</span></div>
+            <div class="timebox"><strong id="seconds">00</strong><span>seconds</span></div>
+          </div>
+          <p class="tiny">Opens at 12:00 AM · 11 December · Nepal time</p>
+        </div>
+        <div id="unlocked" class="hidden">
+          <p class="scribble">It's your day, birthday girl!</p>
+          <button class="primary" id="enter">Open your birthday surprise ♡</button>
+        </div>
+      </div>
+    </section>
+
+    <div id="birthday" class="hidden">
+      <section class="section center">
+        <div class="eyebrow">11 December · your special day</div>
+        <h2>Happy Birthday,<br>Sanskritiii! ♡</h2>
+        <p class="lead">Mayaluuu, today is all about you. I hope your day is full of the kind of happiness you give me without even trying. Keep smiling, sanuuu. You deserve so much good in this world.</p>
+        <div class="cake">🎂</div>
+        <p class="wish">Make a wish, Sansuuu...</p>
+        <button class="primary" id="wish">I made a wish ✨</button>
+        <p class="note hidden" id="wishmsg">I hope it comes true. And I hope you know how loved you are. ♡</p>
+      </section>
+
+      <section class="section">
+        <div class="center">
+          <div class="eyebrow">little pieces of us</div>
+          <h2>Our memories</h2>
+          <p class="lead">A few moments I'd keep on repeat. Add your favourite photos here before sharing the link.</p>
+        </div>
+        <div class="memory-grid">
+          <div class="polaroid"><div class="photo"><img src="photos/memory-1.jpg" alt="A favourite memory" onerror="this.remove();this.parentElement.innerHTML='<div class=&quot;placeholder&quot;>Put your<br>favourite photo<br>here ♡</div>'"></div><div class="caption">this moment ♡</div></div>
+          <div class="polaroid"><div class="photo"><img src="photos/memory-2.jpg" alt="Another favourite memory" onerror="this.remove();this.parentElement.innerHTML='<div class=&quot;placeholder&quot;>A little<br>piece of us ♡</div>'"></div><div class="caption">my favourite people</div></div>
+          <div class="polaroid"><div class="photo"><img src="photos/memory-3.jpg" alt="A special memory" onerror="this.remove();this.parentElement.innerHTML='<div class=&quot;placeholder&quot;>One more<br>memory to keep ♡</div>'"></div><div class="caption">always us</div></div>
+        </div>
+        <p class="note center" style="margin-top:22px">Photo tip: replace memory-1.jpg, memory-2.jpg and memory-3.jpg inside the photos folder with your own pictures. Keep the same filenames.</p>
+      </section>
+
+      <section class="section">
+        <div class="center">
+          <div class="eyebrow">something I wanted to tell you</div>
+          <h2>A little letter for you</h2>
+        </div>
+        <div class="letter">
+          <p>Happiest birthday maylauu 😍😘</p>
+          <p>Janmadin ko dherai dherai subhakamana Sanuuu❤️🎂 Sadhai yesari nai hasirakhanu khusi rahanu ra afno khyal rakhnu Bhagwan le timilai sadhai khusi rakhun ❤️🫶</p>
+          <p>derai padhnuuu exam ma first hunu derai na rishau nu ra Malai Sadhai Maya gari rakhnu haiii sanuuuu 🥺 I loveeeeeeeeeeeeeeeeeeeeeee youuuuuuuuuuuuu soooooooo muchhhh merooo mutuuuu ko tukraaa 🥺💖.</p>
+          <p>Testo jhaga haru parda voru rishau nu aani Hami solve garnu parxa Tara break up ko kura chai na garnu haiii. timi Lai bdy wish gareako ni 3 talai vayexa 😻💋</p>
+          <p>Sadhai Malai Maya gari rakhnu haiii sanuuu ma ni timi Lai kati Maya gari rakhxuu 💋</p>
+          <p>Once again Happy Birthday Sanuuu! 😘💗</p>
+          <div class="sign">Forever your Babu,<br>Prajwal ♡</div>
+        </div>
+      </section>
+
+      <section class="section center">
+        <div class="eyebrow">one last thing</div>
+        <h2>Just for you, Mayaluuu</h2>
+        <p class="lead">If I could give you one thing today, it would be the ability to see yourself the way I see you. Maybe then you'd understand how precious you are to me.</p>
+        <div class="heartline">♡ ♡ ♡</div>
+        <p class="scribble">Happy birthday, my Sanuuu!</p>
+        <p class="note">Made with love, a little effort, and lots of thoughts of you.</p>
+      </section>
+      <div class="footer">your Babu is lucky to have you ♡<br><span style="font:12px 'DM Sans',sans-serif;letter-spacing:.08em">— PRAJWAL</span></div>
+    </div>
+  </main>
+
+  <script>
+    // Midnight in Nepal: 00:00 on 11 December 2026 (UTC+05:45).
+    // This absolute timestamp means the countdown works even if the visitor is in another timezone.
+    const unlockAt = Date.UTC(2026, 11, 10, 18, 15, 0);
+    const $ = id => document.getElementById(id);
+    let opened = false;
+
+    function celebrate() {
+      for (let i=0;i<65;i++) {
+        const piece=document.createElement('i');
+        piece.className='confetti';
+        piece.style.left=Math.random()*100+'vw';
+        piece.style.background=['#d98ca1','#f2c4cf','#c77a8c','#e8c9a7','#fff'][i%5];
+        piece.style.animationDelay=(Math.random()*1.2)+'s';
+        document.body.appendChild(piece);
+        setTimeout(()=>piece.remove(),4800);
+      }
+      for(let i=0;i<12;i++) setTimeout(()=>{
+        const h=document.createElement('span'); h.className='floating'; h.textContent=['♡','♥','✿'][i%3];
+        h.style.left=(Math.random()*95)+'vw'; h.style.fontSize=(18+Math.random()*22)+'px';
+        document.body.appendChild(h); setTimeout(()=>h.remove(),7200);
+      },i*180);
+    }
+
+    function unlock() {
+      $('locked').classList.add('hidden');
+      $('unlocked').classList.remove('hidden');
+      if(!opened) { opened=true; celebrate(); }
+    }
+    function tick() {
+      const left=unlockAt-Date.now();
+      if(left<=0) { unlock(); return; }
+      const d=Math.floor(left/86400000), h=Math.floor(left%86400000/3600000),
+            m=Math.floor(left%3600000/60000), s=Math.floor(left%60000/1000);
+      $('days').textContent=String(d).padStart(2,'0');
+      $('hours').textContent=String(h).padStart(2,'0');
+      $('minutes').textContent=String(m).padStart(2,'0');
+      $('seconds').textContent=String(s).padStart(2,'0');
+    }
+    // Private preview link for Prajwal: append ?preview=1 to the URL.
+    // Share the normal URL with Sanskriti so she gets the real countdown.
+    const previewMode = new URLSearchParams(window.location.search).get('preview') === '1';
+    if (previewMode) {
+      $('topnote').textContent = 'PRIVATE PREVIEW MODE · only share the normal link with Sanskriti ♡';
+      unlock();
+    }
+    tick(); setInterval(tick,1000);
+    $('enter').addEventListener('click',()=>{
+      $('gate').classList.add('hidden');
+      $('birthday').classList.remove('hidden');
+      celebrate();
+      window.scrollTo({top:0,behavior:'smooth'});
+    });
+    $('wish').addEventListener('click',()=>{
+      $('wishmsg').classList.remove('hidden');
+      $('wish').textContent='Wish sent into the universe ♡';
+      celebrate();
+    });
+  </script>
+</body>
+</html>
